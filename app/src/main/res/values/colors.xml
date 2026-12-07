@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="noir_profond">#0D0D12</color>
+    <color name="bleu_nuit">#16213E</color>
+    <color name="anthracite">#1F1F2B</color>
+    <color name="rouge_sang">#8B1E2D</color>
+    <color name="rouge_alerte">#E53935</color>
+    <color name="vert_succes">#1B7F5C</color>
+    <color name="or_detective">#D4AF37</color>
+    <color name="texte_clair">#F2F2F2</color>
+    <color name="texte_gris">#B0B0B8</color>
+    <color name="voile_sombre">#99000000</color>
+    <color name="carte_fond">#CC1F1F2B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

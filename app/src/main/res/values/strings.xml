@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Detective X</string>
+
+    <!-- Menu -->
+    <string name="btn_jouer">Jouer</string>
+    <string name="btn_scores">Top Détectives</string>
+    <string name="btn_quitter">Quitter</string>
+    <string name="hint_nom_joueur">Nom du détective</string>
+
+    <!-- Enquêtes -->
+    <string name="titre_liste">Choisis ton enquête</string>
+    <string name="btn_commencer">Commencer l\'enquête</string>
+
+    <!-- Difficultés -->
+    <string name="difficulte_facile">Facile</string>
+    <string name="difficulte_moyen">Moyen</string>
+    <string name="difficulte_difficile">Difficile</string>
+
+    <!-- Jeu -->
+    <string name="onglet_indices">Indices</string>
+    <string name="onglet_suspects">Suspects</string>
+    <string name="btn_accuser">Accuser</string>
+    <string name="btn_valider">Valider l\'accusation</string>
+
+    <!-- Résultat -->
+    <string name="msg_victoire">Bravo, détective !</string>
+    <string name="msg_mauvaise_accusation">Mauvaise accusation</string>
+    <string name="msg_temps_ecoule">Temps écoulé</string>
+    <string name="label_vrai_coupable">Le vrai coupable était</string>
+    <string name="btn_rejouer">Rejouer</string>
+    <string name="btn_menu">Menu</string>
+
+    <!-- Scores -->
+    <string name="titre_scores">Top Détectives</string>
+    <string name="col_rang">Rang</string>
+    <string name="col_joueur">Joueur</string>
+    <string name="col_score">Score</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DetectiveX" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/or_detective</item>
+        <item name="colorOnPrimary">@color/noir_profond</item>
+        <item name="colorSecondary">@color/rouge_sang</item>
+        <item name="android:windowBackground">@color/noir_profond</item>
+        <item name="android:statusBarColor">@color/noir_profond</item>
+        <item name="android:textColor">@color/texte_clair</item>
+    </style>
+</resources>
