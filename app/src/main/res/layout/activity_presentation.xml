@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/noir_profond"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgAffaire"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:contentDescription="@null"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/txtTitre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/or_detective"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/texte_clair"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/groupDifficulte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="24dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radioFacile"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:checked="true"
+                android:text="@string/difficulte_facile"
+                android:textColor="@color/texte_clair"
+                app:buttonTint="@color/or_detective" />
+
+            <RadioButton
+                android:id="@+id/radioMoyen"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/difficulte_moyen"
+                android:textColor="@color/texte_clair"
+                app:buttonTint="@color/or_detective" />
+
+            <RadioButton
+                android:id="@+id/radioDifficile"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/difficulte_difficile"
+                android:textColor="@color/texte_clair"
+                app:buttonTint="@color/or_detective" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnCommencer"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_commencer"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/rouge_sang" />
+    </LinearLayout>
+</ScrollView>

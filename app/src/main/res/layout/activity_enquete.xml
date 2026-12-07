@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/noir_profond"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtChrono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/or_detective"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp">
+
+        <Button
+            android:id="@+id/btnIndices"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="@string/onglet_indices"
+            app:backgroundTint="@color/bleu_nuit"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnSuspects"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="@string/onglet_suspects"
+            app:backgroundTint="@color/bleu_nuit"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/listIndices"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/noir_profond"
+        android:dividerHeight="8dp" />
+
+    <ListView
+        android:id="@+id/listSuspects"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/noir_profond"
+        android:dividerHeight="8dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnAccuser"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/btn_accuser"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/rouge_sang" />
+</LinearLayout>

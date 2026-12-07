@@ -6,6 +6,9 @@
     <string name="btn_scores">Top Détectives</string>
     <string name="btn_quitter">Quitter</string>
     <string name="hint_nom_joueur">Nom du détective</string>
+    <string name="titre_jeu">DETECTIVE X</string>
+    <string name="sous_titre">Qui est le coupable ?</string>
+    <string name="erreur_nom">Veuillez saisir votre nom</string>
 
     <!-- Enquêtes -->
     <string name="titre_liste">Choisis ton enquête</string>
@@ -35,4 +38,12 @@
     <string name="col_rang">Rang</string>
     <string name="col_joueur">Joueur</string>
     <string name="col_score">Score</string>
+    <string name="score_final">Score : %1$d</string>
+    <string name="btn_effacer">Effacer les scores</string>
+    <string name="aucun_score">Aucun score enregistré</string>
+
+    <string name="indice_cache">Indice %1$d : toucher pour consulter</string>
+    <string name="indice_revele">Indice %1$d : %2$s</string>
+    <string name="suspect_titre">%1$s, %2$d ans (%3$s)</string>
+    <string name="msg_choisir_suspect">Choisis un suspect</string>
 </resources>
