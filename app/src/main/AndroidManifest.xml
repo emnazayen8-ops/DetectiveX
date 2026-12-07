@@ -22,6 +22,9 @@
             android:name=".activities.PresentationActivity"
             android:exported="false" />
         <activity
+            android:name=".activities.ScoreboardActivity"
+            android:exported="false" />
+        <activity
             android:name=".activities.EnqueteListActivity"
             android:exported="false" />
         <activity
